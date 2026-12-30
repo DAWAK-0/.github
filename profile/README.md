@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="profile/logo.png" alt="DAWAK logo: a map pin with a medicine capsule inside" width="112">
+</p>
+
 # DAWAK (دواك)
 
 **Find a medicine, see which nearby pharmacy actually has it, and reserve it with a pickup code.**
