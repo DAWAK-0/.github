@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile/logo.png" alt="DAWAK logo: a map pin with a medicine capsule inside" width="112">
+  <img src="https://raw.githubusercontent.com/DAWAK-0/.github/main/profile/logo.png" alt="DAWAK logo: a map pin with a medicine capsule inside" width="112">
 </p>
 
 # DAWAK (دواك)
